@@ -25,6 +25,7 @@ Control over `perk_random` is done entirely via its `spawnflags`. Each `spawnfla
 | `32` | Stamin-Up |
 | `64` | Deadshot Daiquiri |
 | `128` | Mule Kick |
+| `256` | Electric Cherry |
 
 If no `spawnflags` are selected, the Entity will [`objerror`](https://web.archive.org/web/20240212193953/https://quakewiki.org/wiki/objerror).
 
