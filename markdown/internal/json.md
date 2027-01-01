@@ -277,12 +277,19 @@ Each field defines the HUD image used for that perk:
 * `flopper`
 * `deadshot`
 * `mulekick`
+* `electric_cherry`
 
 ### `powerups.graphics`
 
 * `insta_kill`: HUD icon displayed while Insta-Kill is active.
 
 * `double_points`: HUD icon displayed while Double Points is active.
+
+* `fire_sale`: HUD icon displayed while Fire Sale is active.
+
+* `bonfire_sale`: HUD icon displayed while Bonfire Sale is active.
+
+* `death_machine`: HUD icon displayed while Death Machine is active.
 
 ### `rounds`
 
@@ -302,9 +309,17 @@ Each field defines the HUD image used for that perk:
 
 ### `equipment.graphics`
 
-* `grenade`: HUD icon used for grenades.
+* `dpad`: HUD icon used for Equipment Interface.
+
+* `grenade`: HUD icon used for Stielhandgranate.
 
 * `bouncing_betty`: HUD icon used for Bouncing Betties.
+
+* `monkey_bomb` : HUD icon used for Monkey Bombs.
+
+* `sticky_bomb`: HUD icon used for Sticky Grenades.
+
+* `underbarrel`: HUD icon used for Weapon Alt-Fire.
 
 ### `score`
 
