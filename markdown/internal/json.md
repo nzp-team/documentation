@@ -152,7 +152,7 @@ Free Perk is disabled by default. Its default rotation chance is `0.25`, and it 
 
 * `awarded_score_if_no_perk_obtained` (number, default `0`): Score awarded to a player if none of the allowed perks can be given to them. Negative values remove score without taking the player below zero.
 
-* `allowed_perksacola` (array of up to eight strings): Defines which perks the Power-Up may award. Accepted values are `quickrevive`, `juggernog`, `speedcola`, `doubletap`, `phdflopper`, `staminup`, `deadshot`, and `mulekick`.
+* `allowed_perksacola` (array of up to eight strings): Defines which perks the Power-Up may award. Accepted values are `quickrevive`, `juggernog`, `speedcola`, `doubletap`, `phdflopper`, `staminup`, `deadshot`, `mulekick` and `electriccherry`.
 
 #### `powerup_bonus_points`
 
