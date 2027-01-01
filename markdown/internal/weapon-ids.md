@@ -24,6 +24,7 @@ Note that Pack-A-Punch variants of weapons do not contain a string identifier at
 - M1 Garand - `m1_garand` - `12`
 - M1A1 Carbine - `m1a1_carbine` - `13`
 - STG-44 - `stg-44` - `22`
+- M16 - `m16` - `65`
 
 ### Submachine Guns
 
@@ -59,6 +60,7 @@ Note that Pack-A-Punch variants of weapons do not contain a string identifier at
 - Ray Gun - `ray_gun` - `20`
 - Wunderwaffe DG-2 - `wunderwaffe` - `56`
 - Ray Gun Mk II - `ray_gun_2` - `60`
+- Crossbow Explosive Tip - `crossbow` - `67`
 
 ## Pack-A-Punch Weapons
 
@@ -75,6 +77,7 @@ Note that Pack-A-Punch variants of weapons do not contain a string identifier at
 - M1000 (M1 Garand) - `31`
 - Widdershins RC-1 (M1A1 Carbine) - `34`
 - Spatz-447 + (STG-44) - `41`
+- Skullcrusher (M16) - `66`
 
 ### Submachine Guns
 
@@ -110,3 +113,4 @@ Note that Pack-A-Punch variants of weapons do not contain a string identifier at
 - The Krauss Refibrillator (Ballistic Knife) - `53`
 - Wunderwaffe DG-3 JZ (Wunderwaffe DG-2) - `57`
 - Porter's Mark II Ray Gun (Ray Gun Mk II) - `61`
+- Awful Lawton (Crossbow Explosive Tip) - `68`

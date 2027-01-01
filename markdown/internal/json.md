@@ -152,7 +152,7 @@ Free Perk is disabled by default. Its default rotation chance is `0.25`, and it 
 
 * `awarded_score_if_no_perk_obtained` (number, default `0`): Score awarded to a player if none of the allowed perks can be given to them. Negative values remove score without taking the player below zero.
 
-* `allowed_perksacola` (array of up to eight strings): Defines which perks the Power-Up may award. Accepted values are `quickrevive`, `juggernog`, `speedcola`, `doubletap`, `phdflopper`, `staminup`, `deadshot`, and `mulekick`.
+* `allowed_perksacola` (array of up to nine strings): Defines which perks the Power-Up may award. Accepted values are `quickrevive`, `juggernog`, `speedcola`, `doubletap`, `phdflopper`, `staminup`, `deadshot`, `mulekick` and `electriccherry`.
 
 #### `powerup_bonus_points`
 
@@ -277,12 +277,19 @@ Each field defines the HUD image used for that perk:
 * `flopper`
 * `deadshot`
 * `mulekick`
+* `electric_cherry`
 
 ### `powerups.graphics`
 
 * `insta_kill`: HUD icon displayed while Insta-Kill is active.
 
 * `double_points`: HUD icon displayed while Double Points is active.
+
+* `fire_sale`: HUD icon displayed while Fire Sale is active.
+
+* `bonfire_sale`: HUD icon displayed while Bonfire Sale is active.
+
+* `death_machine`: HUD icon displayed while Death Machine is active.
 
 ### `rounds`
 
@@ -302,9 +309,17 @@ Each field defines the HUD image used for that perk:
 
 ### `equipment.graphics`
 
-* `grenade`: HUD icon used for grenades.
+* `dpad`: HUD icon used for Equipment Interface.
+
+* `grenade`: HUD icon used for Stielhandgranate.
 
 * `bouncing_betty`: HUD icon used for Bouncing Betties.
+
+* `monkey_bomb` : HUD icon used for Monkey Bombs.
+
+* `sticky_bomb`: HUD icon used for Sticky Grenades.
+
+* `underbarrel`: HUD icon used for Weapon Alt-Fire.
 
 ### `score`
 
