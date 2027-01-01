@@ -38,6 +38,7 @@ _Call of Duty: World at War_ and _Call of Duty: Black Ops_ use consistent prices
 - Stielhandgrenate: `250` points (ammo only)
 - Springfield: `200` points
 - Kar98k: `200` points
+- M16: `1200` points
 
 All weapons available off the wall have an ammunition cost that is 50% of the full weapon cost.
 
