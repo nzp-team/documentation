@@ -22,6 +22,9 @@
 | `5` | Free Perk |
 | `6` | Weapon Upgrade |
 | `7` | Bonus Points |
+| `8` | Fire Sale |
+| `9` | Bonfire Sale |
+| `10` | Death Machine |
 
 Random selection follows the current Power-Up rotation and may produce no drop if no Power-Up is eligible.
 
